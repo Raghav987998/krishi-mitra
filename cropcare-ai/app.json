@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "KrishiMitra AI",
+    "slug": "krishimitra-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "krishimitraai",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.krishimitra.ai"
+    },
+    "android": {
+      "package": "com.krishimitra.ai",
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-monochrome.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-localization"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d2b283ea-1826-439b-b7c9-cb54730ae439"
+      }
+    }
+  }
+}
